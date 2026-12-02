@@ -1,6 +1,6 @@
 {
   "AAAU|1Y": "neutral",
-  "AAAU|5Y": "near_oversold",
+  "AAAU|5Y": "neutral",
   "AAPL|1Y": "neutral",
   "AAPL|5Y": "neutral",
   "AMD|1Y": "neutral",
@@ -14,7 +14,7 @@
   "GOOGL|1Y": "neutral",
   "GOOGL|5Y": "neutral",
   "IBIT|1Y": "near_oversold",
-  "IBIT|5Y": "neutral",
+  "IBIT|5Y": "near_oversold",
   "MDB|1Y": "neutral",
   "MDB|5Y": "neutral",
   "META|1Y": "neutral",
