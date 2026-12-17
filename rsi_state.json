@@ -1,7 +1,7 @@
 {
   "AAAU|1Y": "neutral",
   "AAAU|5Y": "neutral",
-  "AAPL|1Y": "neutral",
+  "AAPL|1Y": "near_oversold",
   "AAPL|5Y": "neutral",
   "AMD|1Y": "neutral",
   "AMD|5Y": "neutral",
@@ -22,7 +22,7 @@
   "MSFT|1Y": "neutral",
   "MSFT|5Y": "neutral",
   "NVDA|1Y": "neutral",
-  "NVDA|5Y": "near_oversold",
+  "NVDA|5Y": "neutral",
   "PLTR|1Y": "neutral",
   "PLTR|5Y": "neutral",
   "QQQ|1Y": "neutral",
