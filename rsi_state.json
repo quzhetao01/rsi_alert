@@ -17,7 +17,7 @@
   "IBIT|5Y": "oversold",
   "MDB|1Y": "neutral",
   "MDB|5Y": "neutral",
-  "META|1Y": "near_overbought",
+  "META|1Y": "neutral",
   "META|5Y": "neutral",
   "MSFT|1Y": "neutral",
   "MSFT|5Y": "neutral",
@@ -39,6 +39,6 @@
   "USO|5Y": "neutral",
   "VOO|1Y": "neutral",
   "VOO|5Y": "neutral",
-  "VST|1Y": "near_overbought",
+  "VST|1Y": "neutral",
   "VST|5Y": "neutral"
 }
